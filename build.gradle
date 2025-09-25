@@ -1,0 +1,26 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+application {
+    mainClass = 'image.classifier.Main'  // your Main class fully qualified if in a package
+}
+
+
+group 'com.yourname'
+version '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+     mavenLocal()
+    maven { url 'https://oss.sonatype.org/content/repositories/snapshots/' }
+}
+
+dependencies {
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+
+    // Jackson for JSON parsing
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.15.2'
+}
+
